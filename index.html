@@ -1,0 +1,818 @@
+اي رايك <!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="shortcut icon" href="Gemini_Generated_Image_8l04hc8l04hc8l04.png" type="image/x-icon">
+
+  <title>استوديو نيكسورا | Nexora Studio</title>
+
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+
+
+  <style>
+
+    * { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
+
+    body { background: #050816; color: white; overflow-x: hidden; }
+
+    
+
+    .glass {
+
+      background: rgba(255, 255, 255, 0.03);
+
+      backdrop-filter: blur(15px);
+
+      border: 1px solid rgba(255, 255, 255, 0.1);
+
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    }
+
+    
+
+    .glass:hover {
+
+      background: rgba(255, 255, 255, 0.07);
+
+      border-color: rgba(59, 130, 246, 0.5);
+
+      transform: translateY(-8px);
+
+    }
+
+
+
+    .glow-blue { box-shadow: 0 0 20px rgba(59, 130, 246, 0.4); }
+
+    
+
+    .gradient-text {
+
+      background: linear-gradient(90deg, #60a5fa, #a78bfa);
+
+      -webkit-background-clip: text;
+
+      -webkit-text-fill-color: transparent;
+
+    }
+
+
+
+    .faq-item[open] summary span { transform: rotate(180deg); }
+
+    summary::-webkit-details-marker { display: none; }
+
+
+
+    ::-webkit-scrollbar { width: 8px; }
+
+    ::-webkit-scrollbar-track { background: #050816; }
+
+    ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 10px; }
+
+    ::-webkit-scrollbar-thumb:hover { background: #3b82f6; }
+
+
+
+    .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+
+    .reveal.active { opacity: 1; transform: translateY(0); }
+
+
+
+    @keyframes fadeIn {
+
+      from { opacity: 0; transform: translateY(20px); }
+
+      to { opacity: 1; transform: translateY(0); }
+
+    }
+
+    .fade-in { animation: fadeIn 0.8s ease-out forwards; }
+
+  </style>
+
+</head>
+
+
+
+<body>
+
+
+
+  <!-- NAVBAR -->
+
+  <nav class="fixed w-full top-0 z-50 glass">
+
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+      <div class="flex items-center gap-3">
+
+        <div class="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center font-bold text-xl shadow-lg">N</div>
+
+        <h1 class="text-xl font-bold tracking-wider">NEXORA <span class="text-blue-400">STUDIO</span></h1>
+
+      </div>
+
+      <div class="hidden md:flex gap-8 text-sm font-medium">
+
+        <a href="#portfolio" class="hover:text-blue-400 transition text-gray-300">أعمالنا</a>
+
+        <a href="#services" class="hover:text-blue-400 transition text-gray-300">خدماتنا</a>
+
+        <a href="#academy" class="hover:text-blue-400 transition text-gray-300">الأكاديمية</a>
+
+        <a href="#reviews" class="hover:text-blue-400 transition text-gray-300">قالوا عننا</a>
+
+      </div>
+
+      <a href="https://wa.me/201096295395" class="bg-blue-600 px-6 py-2 rounded-lg font-bold text-sm glow-blue hover:bg-blue-700 transition">تواصل معنا</a>
+
+    </div>
+
+  </nav>
+
+
+
+  <!-- HERO -->
+
+  <section class="min-h-screen flex items-center justify-center pt-20 px-6 relative">
+
+    <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-600/10 blur-[120px] rounded-full"></div>
+
+    <div class="max-w-5xl text-center z-10 fade-in">
+
+      <h1 class="text-5xl md:text-7xl font-black mb-8 leading-tight">
+
+        بنحول أفكارك لـ <span class="gradient-text" id="typewriter"></span>
+
+      </h1>
+
+      <p class="text-gray-400 text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">
+
+        ستوديو متكامل للبرمجة، التصميم، والتسويق.. بنكبر حلمك وبنعلمك إزاي تسبق الكل بلمسة إبداعية.
+
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-4">
+
+        <a href="https://mohsenabdelmoneim.github.io/cv/" target="_blank" class="bg-white text-black px-8 py-3 rounded-xl font-bold flex items-center gap-2 hover:bg-gray-200 transition shadow-xl">
+
+          📄 بورتفوليو محسن
+
+        </a>
+
+        <a href="https://mohsenabdelmoneim.github.io/Nadia-Hisham/" target="_blank" class="glass px-8 py-3 rounded-xl font-bold hover:bg-white/5 transition flex items-center gap-2">
+
+          👩‍💼 بروفايل ندى
+
+        </a>
+
+      </div>
+
+      <div class="mt-10 flex flex-wrap justify-center gap-4 reveal">
+
+        <a href="https://wa.me/201096295395" class="bg-green-600/20 border border-green-500/50 px-6 py-2 rounded-full text-sm font-bold hover:bg-green-600 transition flex items-center gap-2">
+
+            <span class="text-lg">💬</span> واتساب محسن
+
+        </a>
+
+        <a href="https://wa.me/201114763489" class="bg-green-600/20 border border-green-500/50 px-6 py-2 rounded-full text-sm font-bold hover:bg-green-600 transition flex items-center gap-2">
+
+            <span class="text-lg">💬</span> واتساب ندى
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- STATS -->
+
+  <section class="py-10 max-w-7xl mx-auto px-6 reveal">
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+
+      <div class="glass p-6 rounded-2xl">
+
+        <h3 class="text-3xl font-black text-blue-400">+50</h3>
+
+        <p class="text-gray-500 text-sm mt-2">مشروع خلصان</p>
+
+      </div>
+
+      <div class="glass p-6 rounded-2xl">
+
+        <h3 class="text-3xl font-black text-purple-400">+100</h3>
+
+        <p class="text-gray-500 text-sm mt-2">طالب اتعلم معانا</p>
+
+      </div>
+
+      <div class="glass p-6 rounded-2xl">
+
+        <h3 class="text-3xl font-black text-green-400">24/7</h3>
+
+        <p class="text-gray-500 text-sm mt-2">دعم فني</p>
+
+      </div>
+
+      <div class="glass p-6 rounded-2xl">
+
+        <h3 class="text-3xl font-black text-orange-400">∞</h3>
+
+        <p class="text-gray-500 text-sm mt-2">إبداع</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- SERVICES -->
+
+  <section id="services" class="py-24 px-6 max-w-7xl mx-auto">
+
+    <div class="mb-16 border-r-4 border-blue-500 pr-4 reveal">
+
+      <h2 class="text-4xl font-black">خدماتنا ومصادرنا</h2>
+
+      <p class="text-gray-400 mt-2">حلول رقمية وتعليمية متكاملة بلمسة احترافية</p>
+
+    </div>
+
+
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <div class="glass p-8 rounded-3xl group reveal">
+
+        <div class="text-5xl mb-6 transform group-hover:scale-110 transition-transform">📄</div>
+
+        <h3 class="text-2xl font-bold mb-4 text-blue-400">تصميم CV احترافي</h3>
+
+        <p class="text-gray-400 leading-relaxed">سيرة ذاتية قوية تخليك تتقبل في أهم الشركات.</p>
+
+      </div>
+
+      <div class="glass p-8 rounded-3xl group reveal">
+
+        <div class="text-5xl mb-6 transform group-hover:scale-110 transition-transform">🔬</div>
+
+        <h3 class="text-2xl font-bold mb-4 text-purple-400">إعداد الأبحاث</h3>
+
+        <p class="text-gray-400 leading-relaxed">كتابة وتنسيق الأبحاث الجامعية بمصادر موثوقة.</p>
+
+      </div>
+
+      <div class="glass p-8 rounded-3xl group reveal">
+
+        <div class="text-5xl mb-6 transform group-hover:scale-110 transition-transform">📊</div>
+
+        <h3 class="text-2xl font-bold mb-4 text-orange-400">عروض تقديمية</h3>
+
+        <p class="text-gray-400 leading-relaxed">عروض PowerPoint و Canva بتصاميم متحركة.</p>
+
+      </div>
+
+      <div class="glass p-8 rounded-3xl group reveal">
+
+        <div class="text-5xl mb-6 transform group-hover:scale-110 transition-transform">📝</div>
+
+        <h3 class="text-2xl font-bold mb-4 text-blue-500">تنسيق ملفات وورد</h3>
+
+        <p class="text-gray-400 leading-relaxed">تنسيق الكتب والتقارير على Word بأعلى جودة.</p>
+
+      </div>
+
+      <div class="glass p-8 rounded-3xl group border-2 border-blue-600/20 reveal">
+
+        <div class="text-5xl mb-6 transform group-hover:scale-110 transition-transform">👨‍🏫</div>
+
+        <h3 class="text-2xl font-bold mb-4 text-blue-300">شرح كورسات تقنية</h3>
+
+        <p class="text-gray-400 leading-relaxed">شرح مبسط لمجالات البرمجة (Frontend, UI/UX) بأسلوب عملي.</p>
+
+      </div>
+
+      <div class="glass p-8 rounded-3xl group border-2 border-purple-600/20 reveal">
+
+        <div class="text-5xl mb-6 transform group-hover:scale-110 transition-transform">💼</div>
+
+        <h3 class="text-2xl font-bold mb-4 text-purple-300">عمل بورتفوليو</h3>
+
+        <p class="text-gray-400 leading-relaxed">بنبني لك معرض أعمال احترافي يعرض مهاراتك للعملاء.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- ACADEMY -->
+
+  <section id="academy" class="py-24 px-6 bg-white/5 relative overflow-hidden">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-16 reveal">
+
+        <h2 class="text-4xl md:text-6xl font-black mb-6">أكاديمية <span class="text-blue-500">نيكسورا</span></h2>
+
+        <p class="text-gray-300 text-lg max-w-2xl mx-auto leading-relaxed">بنعطيك الخلاصة في البرمجة والتصميم بأسلوب مصري بسيط ومباشر.</p>
+
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <div class="glass p-10 rounded-[3rem] reveal">
+
+          <div class="text-4xl mb-6">🚀</div>
+
+          <h3 class="text-2xl font-bold mb-4">شرح عملي حقيقي</h3>
+
+          <p class="text-gray-400">بنشرح مشاريع حقيقية مش مجرد نظري، هدفنا تطلع بتعرف تنفذ بإيدك.</p>
+
+          <div class="mt-6 text-blue-400 font-bold">✓ مشاريع Real-world</div>
+
+        </div>
+
+        <div class="glass p-10 rounded-[3rem] reveal">
+
+          <div class="text-4xl mb-6">🤝</div>
+
+          <h3 class="text-2xl font-bold mb-4">متابعة دايماً</h3>
+
+          <p class="text-gray-400">بنمشي معاك خطوة بخطوة في كل كود لحد ما تخلص مشروعك الخاص.</p>
+
+          <div class="mt-6 text-purple-400 font-bold">✓ متابعة شخصية</div>
+
+        </div>
+
+        <div class="glass p-10 rounded-[3rem] reveal">
+
+          <div class="text-4xl mb-6">🛠️</div>
+
+          <h3 class="text-2xl font-bold mb-4">دعم فني خاص</h3>
+
+          <p class="text-gray-400">دعم فني متاح لطلاب الكورسات في أي وقت لحل أي مشكلة تقنية تواجهك.</p>
+
+          <div class="mt-6 text-green-400 font-bold">✓ Support 24/7</div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- PORTFOLIO -->
+
+  <section id="portfolio" class="py-24 px-6 max-w-7xl mx-auto text-right">
+
+    <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6 reveal">
+
+      <div>
+
+        <h2 class="text-4xl font-black mb-2">معرض أعمالنا</h2>
+
+        <p class="text-gray-400">بص على شغلنا واحكم بنفسك</p>
+
+      </div>
+
+      <div class="flex gap-2 bg-white/5 p-2 rounded-xl border border-white/10">
+
+        <button onclick="filterPortfolio('all')" class="px-6 py-2 rounded-lg hover:bg-blue-600 transition text-sm font-bold">الكل</button>
+
+        <button onclick="filterPortfolio('dev')" class="px-6 py-2 rounded-lg hover:bg-blue-600 transition text-sm font-bold">برمجة</button>
+
+        <button onclick="filterPortfolio('design')" class="px-6 py-2 rounded-lg hover:bg-blue-600 transition text-sm font-bold">تصميم</button>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+
+      <div class="portfolio-item glass rounded-[2rem] overflow-hidden group reveal" data-category="dev">
+
+        <div class="h-56 bg-gray-900 overflow-hidden">
+
+          <img src="Opera Snapshot_2026-05-14_203415_mohsenabdelmoneim.github.io.png" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+
+        </div>
+
+        <div class="p-8 text-right">
+
+          <span class="text-blue-400 text-xs font-black tracking-widest uppercase">Web Dev</span>
+
+            <p class="text-gray-400 text-sm mt-3 leading-relaxed">موقع تعريفي بسيط لعرض خدمات البراند.</p>
+          <h3 class="text-2xl font-bold mt-2 text-white">Nove</h3>
+
+          <button class="px-6 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 transition text-sm font-bold"><a href="https://mohsenabdelmoneim.github.io/nove/index.html">View Project</a></button>
+</a>
+
+        </div>
+
+      </div>
+
+      <div class="portfolio-item glass rounded-[2rem] overflow-hidden group reveal" data-category="dev">
+
+        <div class="h-56 bg-gray-900 overflow-hidden">
+
+          <img src="gum.png" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+
+        </div>
+
+        <div class="p-8 text-right">
+
+          <span class="text-blue-400 text-xs font-black tracking-widest uppercase">Graduation Project</span>
+
+
+          <p class="text-gray-400 text-sm mt-3 leading-relaxed">نظام إدارة صالات رياضية متكامل.</p>
+        
+          <button class="px-6 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 transition text-sm font-bold"><a href="https://snazzy-marshmallow-1282a2.netlify.app">View Project</a></button>
+
+
+
+        </div>
+
+      </div>
+
+      <div class="portfolio-item glass rounded-[2rem] overflow-hidden group reveal" data-category="design">
+
+        <div class="h-56 bg-gray-900 overflow-hidden">
+
+          <img src="WhatsApp Image 2026-05-07 at 11.08.26 PM.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+
+        </div>
+
+        <div class="p-8 text-right">
+
+          <span class="text-green-400 text-xs font-black tracking-widest uppercase">Branding</span>
+
+          <h3 class="text-2xl font-bold mt-2 text-white">دعاية Kafr Manaker</h3>
+
+          <p class="text-gray-400 text-sm mt-3 leading-relaxed">تصميمات سوشيال ميديا وبوسترات دعائية.</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- FAQ -->
+
+  <section id="faq" class="py-24 px-6 bg-white/5">
+
+    <div class="max-w-4xl mx-auto">
+
+      <div class="text-center mb-16 reveal">
+
+        <h2 class="text-4xl font-black mb-4">أسئلة بتيجي في بالك 🤔</h2>
+
+        <p class="text-gray-400 text-lg">عشان نوفر عليك الحيرة، جاوبنا على كل اللي محتاج تعرفه عننا</p>
+
+      </div>
+
+      <div class="space-y-4">
+
+        <details class="faq-item glass p-6 rounded-2xl cursor-pointer group reveal">
+
+          <summary class="flex justify-between items-center font-bold text-lg list-none">
+
+            أنتوا بتعملوا مشاريع تخرج وبرمجة خاصة؟ <span class="transition-transform duration-300">▼</span>
+
+          </summary>
+
+          <p class="mt-4 text-gray-400 leading-relaxed">أيوه طبعاً، متخصصين في برمجة الأنظمة ومشاريع التخرج (زي GymZone) وبنستخدم أحدث التقنيات زي React و Tailwind و Firebase.</p>
+
+        </details>
+
+        <details class="faq-item glass p-6 rounded-2xl cursor-pointer group reveal">
+
+          <summary class="flex justify-between items-center font-bold text-lg list-none">
+
+            ممكن أشوف بورتفوليو حقيقي لشغلكوا؟ <span class="transition-transform duration-300">▼</span>
+
+          </summary>
+
+          <p class="mt-4 text-gray-400 leading-relaxed">تقدر تطلع على بورتفوليو محسن من الزرار اللي فوق، وهتلاقي فيه مشاريع حقيقية مرفوعة لايف على GitHub و Vercel بوضوح.</p>
+
+        </details>
+
+        <details class="faq-item glass p-6 rounded-2xl cursor-pointer group reveal">
+
+          <summary class="flex justify-between items-center font-bold text-lg list-none">
+
+            هل بتساعدوا في التصميمات والدعاية؟ <span class="transition-transform duration-300">▼</span>
+
+          </summary>
+
+          <p class="mt-4 text-gray-400 leading-relaxed">جداً، عندنا ندى متخصصة في الماركتنج وبنعمل تصميمات بوسترات وإدارة سوشيال ميديا باحترافية تخلي البراند بتاعك يسمع.</p>
+
+        </details>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- REVIEWS (10 تقييمات) -->
+
+  <section id="reviews" class="py-24 px-6 max-w-7xl mx-auto">
+
+    <h2 class="text-4xl font-black text-center mb-16 reveal">كلام الناس عننا ⭐</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <div class="glass p-8 rounded-[2rem] reveal border-blue-500/10">
+
+        <div class="flex text-yellow-500 mb-6 gap-1">⭐ ⭐ ⭐ ⭐ ⭐</div>
+
+        <p class="text-gray-300 italic mb-8">"يا جماعة والله محسن ده تسلم ايده، عملي الـ CV في وقت قياسي وطلع بروفيشنال أوي، بسببه اتقبلت في أول إنترفيو رحته."</p>
+
+        <div class="flex items-center gap-4">
+
+          <a href="https://wa.me/201096295395" class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center font-bold text-white hover:scale-110 transition">أ</a>
+
+          <div><h4 class="font-bold">أحمد الشيمي</h4><p class="text-xs text-gray-500">Junior Developer</p></div>
+
+        </div>
+
+      </div>
+
+      <div class="glass p-8 rounded-[2rem] reveal border-purple-500/10">
+
+        <div class="flex text-yellow-500 mb-6 gap-1">⭐ ⭐ ⭐ ⭐ ⭐</div>
+
+        <p class="text-gray-300 italic mb-8">"ندى بجد شاطرة أوي في التسويق، مسكتلي بيدج المحل والريتش زاد جداً والمبيعات فرقت من أول أسبوعين بجد."</p>
+
+        <div class="flex items-center gap-4">
+
+          <a href="https://wa.me/201114763489" class="w-10 h-10 rounded-full bg-purple-600 flex items-center justify-center font-bold text-white hover:scale-110 transition">م</a>
+
+          <div><h4 class="font-bold">منى إبراهيم</h4><p class="text-xs text-gray-500">صاحبة بيزنس أونلاين</p></div>
+
+        </div>
+
+      </div>
+
+      <div class="glass p-8 rounded-[2rem] reveal border-green-500/10">
+
+        <div class="flex text-yellow-500 mb-6 gap-1">⭐ ⭐ ⭐ ⭐ ⭐</div>
+
+        <p class="text-gray-300 italic mb-8">"كنت محتاس في بحث التخرج، والشباب هنا خلصوهولي منسق وشكله يفتح النفس، والدكاترة عجبهم جداً."</p>
+
+        <div class="flex items-center gap-4">
+
+          <div class="w-10 h-10 rounded-full bg-green-600 flex items-center justify-center font-bold text-white">ك</div>
+
+          <div><h4 class="font-bold">كريم محمود</h4><p class="text-xs text-gray-500">طالب رابعة نظم</p></div>
+
+        </div>
+
+      </div>
+
+      <div class="glass p-8 rounded-[2rem] reveal">
+
+        <p class="text-gray-300 italic mb-6">"البرسنتيشن كان عالمي، والأنيميشن فيه خلى المناقشة ممتعة جداً، تسلم إيديكوا."</p>
+
+        <h4 class="font-bold text-orange-400">سارة علي</h4>
+
+      </div>
+
+      <div class="glass p-8 rounded-[2rem] reveal">
+
+        <p class="text-gray-300 italic mb-6">"كورس الـ Frontend مع محسن غير طريقتي في الكود تماماً، الشرح بسيط ومصرى جداً."</p>
+
+        <h4 class="font-bold text-red-400">ياسين عمر</h4>
+
+      </div>
+
+      <div class="glass p-8 rounded-[2rem] reveal">
+
+        <p class="text-gray-300 italic mb-6">"تنسيق ملفات الوورد دقيق جداً والتقرير طلع كأنه كتاب مطبوع، بجد ناس محترفة."</p>
+
+        <h4 class="font-bold text-cyan-400">هدير محمد</h4>
+
+      </div>
+
+      <div class="glass p-8 rounded-[2rem] reveal">
+
+        <p class="text-gray-300 italic mb-6">"عملت البورتفوليو بتاعي هنا، وبجد أي حد ببعتله اللينك بينبهر بالتصميم والسرعة."</p>
+
+        <h4 class="font-bold text-yellow-400">محمود خالد</h4>
+
+      </div>
+
+      <div class="glass p-8 rounded-[2rem] reveal">
+
+        <p class="text-gray-300 italic mb-6">"الالتزام بالمواعيد أكتر حاجة عجبتني، طلبت الشغل ووصلني قبل الميعاد بساعتين."</p>
+
+        <h4 class="font-bold text-indigo-400">دعاء حسن</h4>
+
+      </div>
+
+      <div class="glass p-8 rounded-[2rem] reveal">
+
+        <p class="text-gray-300 italic mb-6">"تيم نيكسورا مريح جداً في التعامل، بيفهموا اللي في دماغك وينفذوه وأكتر."</p>
+
+        <h4 class="font-bold text-teal-400">إسلام علي</h4>
+
+      </div>
+
+      <div class="glass p-8 rounded-[2rem] reveal">
+
+        <p class="text-gray-300 italic mb-6">"لو محتار تبدأ منين في مشروعك، كلمهم وهما هيرتبولك كل حاجة زي ما حصل معايا."</p>
+
+        <h4 class="font-bold text-yellow-500">نورهان عادل</h4>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- FINAL CTA (WhatsApp Links Included) -->
+
+  <section class="py-24 text-center px-6 reveal">
+
+    <div class="glass p-12 rounded-[3rem] max-w-4xl mx-auto border-2 border-blue-600/30">
+
+      <h2 class="text-4xl font-black mb-6">جاهز تبدأ رحلتك معانا؟</h2>
+
+      <p class="text-gray-400 mb-10 text-lg">دوس على الرقم اللي محتاجه وهنرد عليك فوراً.</p>
+
+      <div class="flex flex-wrap justify-center gap-6">
+
+        <a href="https://wa.me/201096295395" class="bg-blue-600 px-10 py-4 rounded-2xl font-black text-xl glow-blue hover:bg-blue-700 transition flex items-center gap-2">
+
+            <span>🚀</span> محسن (برمجة)
+
+        </a>
+
+        <a href="https://wa.me/201114763489" class="bg-purple-600 px-10 py-4 rounded-2xl font-black text-xl hover:bg-purple-700 transition flex items-center gap-2 shadow-lg shadow-purple-900/20">
+
+            <span>📢</span> ندى (تسويق)
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <footer class="py-12 px-6 border-t border-white/10">
+
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+
+      <div class="flex items-center gap-3">
+
+        <div class="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center font-bold text-white shadow-lg">N</div>
+
+        <p class="text-gray-400 font-bold">NEXORA STUDIO</p>
+
+      </div>
+
+      <div class="flex gap-10 text-sm text-gray-500">
+
+        <a href="https://mohsenabdelmoneim.github.io/cv/" class="hover:text-blue-400 transition">بورتفوليو محسن</a>
+
+        <a href="https://mohsenabdelmoneim.github.io/Nadia-Hisham/" class="hover:text-blue-400 transition">بروفايل ندى</a>
+
+      </div>
+
+      <p class="text-xs text-gray-600">© 2026 | Nexora Studio by Mohsen</p>
+
+    </div>
+
+  </footer>
+
+
+
+  <script>
+
+    const textArr = "واقع رقمي ملموس..";
+
+    let indexChar = 0;
+
+    function typeWriter() {
+
+      if (indexChar < textArr.length) {
+
+        document.getElementById("typewriter").innerHTML += textArr.charAt(indexChar);
+
+        indexChar++;
+
+        setTimeout(typeWriter, 150);
+
+      }
+
+    }
+
+    typeWriter();
+
+
+
+    function reveal() {
+
+      var reveals = document.querySelectorAll(".reveal");
+
+      for (var i = 0; i < reveals.length; i++) {
+
+        var windowHeight = window.innerHeight;
+
+        var elementTop = reveals[i].getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - 100) { reveals[i].classList.add("active"); }
+
+      }
+
+    }
+
+    window.addEventListener("scroll", reveal);
+
+    reveal();
+
+
+
+    function filterPortfolio(category) {
+
+      const items = document.querySelectorAll('.portfolio-item');
+
+      items.forEach(item => {
+
+        if (category === 'all' || item.getAttribute('data-category') === category) {
+
+          item.style.display = 'block';
+
+        } else {
+
+          item.style.display = 'none';
+
+        }
+
+      });
+
+    }
+
+
+
+    window.addEventListener('scroll', () => {
+
+      const nav = document.querySelector('nav');
+
+      if (window.scrollY > 50) { nav.classList.add('bg-black/80', 'backdrop-blur-xl'); }
+
+      else { nav.classList.remove('bg-black/80', 'backdrop-blur-xl'); }
+
+    });
+
+  </script>
+
+
+
+</body>
+
+</html>
